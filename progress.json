@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:55:47.242Z",
+  "generated_at": "2026-12-02T13:39:37.547Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -1079,6 +1079,19 @@
       "last_pushed_at": "2026-12-02T12:55:46.413Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:867": {
+      "kind": "problem",
+      "id": "867",
+      "title": "Calculate LoRA Trainable Parameter Count vs Full Fine-Tuning",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/867",
+      "path": "problems/0867-calculate-lora-trainable-parameter-count-vs-full-fine-tuning",
+      "first_solved_at": "2026-12-02T13:39:36.670Z",
+      "last_pushed_at": "2026-12-02T13:39:36.670Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
