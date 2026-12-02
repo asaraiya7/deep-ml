@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:31:12.195Z",
+  "generated_at": "2026-12-02T12:04:37.334Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -1053,6 +1053,19 @@
       "last_pushed_at": "2026-12-02T11:31:10.781Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:2790": {
+      "kind": "problem",
+      "id": "2790",
+      "title": "Measuring the Attention Sink: First-Token Attention and Massive Activations",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2790",
+      "path": "problems/2790-measuring-the-attention-sink-first-token-attention-and-massive-activations",
+      "first_solved_at": "2026-12-02T12:04:36.333Z",
+      "last_pushed_at": "2026-12-02T12:04:36.333Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

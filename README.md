@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**81** solved · 81 problems · 0 labs · 0 math · 0 intuition
+**82** solved · 82 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Learning Rate Decay](https://www.deep-ml.com/problems/377) | easy | 2026-10-27 | [solution](problems/0377-linear-learning-rate-decay) |
 | [Mean Pooling Over Sequence Embeddings for Classification](https://www.deep-ml.com/problems/1063) | easy | 2026-10-12 | [solution](problems/1063-mean-pooling-over-sequence-embeddings-for-classification) |
 | [Mean Squared Error from Scratch](https://www.deep-ml.com/problems/1228) | easy | 2026-10-14 | [solution](problems/1228-mean-squared-error-from-scratch) |
+| [Measuring the Attention Sink: First-Token Attention and Massive Activations](https://www.deep-ml.com/problems/2790) | easy | 2026-12-02 | [solution](problems/2790-measuring-the-attention-sink-first-token-attention-and-massive-activations) |
 | [One SGD Update Step](https://www.deep-ml.com/problems/1234) | easy | 2026-10-13 | [solution](problems/1234-one-sgd-update-step) |
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-10-30 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/881) | easy | 2026-10-07 | [solution](problems/0881-reshape-and-transpose-a-tensor) |
