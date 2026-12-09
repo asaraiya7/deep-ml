@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:06:56.884Z",
+  "generated_at": "2026-12-09T13:19:58.044Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -1118,6 +1118,19 @@
       "last_pushed_at": "2026-12-05T14:06:55.386Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1840": {
+      "kind": "problem",
+      "id": "1840",
+      "title": "Fold BatchNorm into the Preceding Convolution",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1840",
+      "path": "problems/1840-fold-batchnorm-into-the-preceding-convolution",
+      "first_solved_at": "2026-12-09T13:19:57.237Z",
+      "last_pushed_at": "2026-12-09T13:19:57.237Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
